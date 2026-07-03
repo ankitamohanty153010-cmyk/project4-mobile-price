@@ -1,0 +1,301 @@
+Model,Color,Memory_GB,RAM_GB,Battery_mAh,Rear_Camera_MP,Front_Camera_MP,AI_Lens,Height_mm,Processor,Price_USD
+Oppo Reno 10,Gold,64,8,6000,64,8,0,157.8,Snapdragon 8 Gen 2,1156
+OnePlus 11,Gold,256,8,4500,64,16,1,168.9,Snapdragon 8 Gen 2,1472
+Realme 11,Black,256,16,4000,50,16,1,149.8,Exynos 1380,2621
+Redmi Note 12,Silver,64,6,5000,48,8,0,173.0,Snapdragon 778G,807
+Oppo Reno 10,Gold,64,16,4000,108,8,0,170.6,Snapdragon 778G,1829
+Motorola G73,Blue,512,6,6000,108,32,1,145.7,Dimensity 9200,2300
+Pixel 7,Green,512,8,3000,108,8,0,167.5,Exynos 1380,2602
+Oppo Reno 10,Black,128,8,3000,50,32,1,160.1,Exynos 1380,1702
+Realme 11,Green,512,16,5000,64,32,1,159.8,Snapdragon 778G,3105
+Redmi Note 12,Gold,256,16,3000,200,8,1,153.7,Dimensity 9200,3083
+OnePlus 11,Gold,256,6,3000,200,12,1,157.5,Snapdragon 8 Gen 2,1790
+Realme 11,Black,64,12,5000,50,12,0,153.9,Apple A15,1398
+Realme 11,Blue,512,6,5000,200,32,0,158.9,Helio G99,3036
+Pixel 7,White,128,16,6000,108,8,0,162.0,Snapdragon 8 Gen 2,2173
+Vivo V27,Black,256,16,3000,48,12,0,163.6,Snapdragon 778G,1903
+Redmi Note 12,White,256,4,3000,12,8,0,158.6,Helio G99,512
+iPhone 14,Silver,128,16,6000,64,8,0,165.2,Apple A15,2568
+Realme 11,White,128,4,4500,64,8,0,144.9,Apple A15,859
+Vivo V27,Blue,256,12,4500,50,50,1,147.4,Dimensity 9200,1844
+iPhone 14,Silver,256,6,4500,64,8,0,168.7,Helio G99,1828
+Redmi Note 12,White,128,6,6000,108,50,0,151.3,Dimensity 9200,1823
+Galaxy S23,Silver,256,4,3000,200,32,1,140.8,Snapdragon 8 Gen 2,1922
+Motorola G73,White,64,6,6000,108,12,0,145.4,Exynos 1380,1788
+Vivo V27,Blue,64,16,6000,50,12,0,147.8,Exynos 1380,2081
+Nokia G60,White,128,8,4500,108,12,1,173.5,Exynos 1380,1983
+Galaxy S23,White,512,4,4000,200,12,0,160.1,Helio G99,2685
+Motorola G73,White,128,6,3000,48,12,0,172.6,Exynos 1380,1380
+Pixel 7,Black,128,4,4500,50,12,0,160.1,Snapdragon 8 Gen 2,1381
+Oppo Reno 10,Black,512,4,4000,48,12,1,156.8,Dimensity 9200,2194
+OnePlus 11,Black,512,8,4000,12,32,0,151.0,Helio G99,1552
+Nokia G60,Blue,512,16,5000,48,8,0,161.2,Dimensity 9200,2785
+Pixel 7,Silver,64,4,3000,12,16,1,144.9,Helio G99,1266
+Redmi Note 12,Gold,256,6,4000,12,50,0,171.4,Dimensity 9200,1045
+Pixel 7,White,64,12,4500,48,16,1,169.0,Apple A15,2198
+Oppo Reno 10,White,256,4,5000,50,16,1,151.1,Dimensity 9200,1017
+Redmi Note 12,Blue,64,4,3000,200,8,0,173.3,Exynos 1380,1572
+Nokia G60,White,256,8,6000,108,8,1,168.9,Apple A15,2523
+Oppo Reno 10,Black,64,16,4500,108,8,1,163.3,Dimensity 9200,2112
+iPhone 14,Gold,512,12,4000,200,12,0,144.3,Helio G99,2619
+OnePlus 11,Green,128,6,4000,12,32,1,156.7,Helio G99,774
+Nokia G60,White,64,12,4500,12,12,1,157.7,Helio G99,2011
+iPhone 14,Black,256,6,4000,50,32,0,148.1,Snapdragon 778G,1363
+Motorola G73,Green,512,16,5000,64,32,0,142.8,Snapdragon 8 Gen 2,2414
+Nokia G60,Gold,64,6,3000,48,16,0,167.2,Helio G99,1173
+Motorola G73,Green,64,8,5000,12,16,1,144.3,Apple A15,917
+Redmi Note 12,Black,512,8,4000,108,32,0,160.8,Helio G99,1744
+iPhone 14,Silver,64,8,6000,50,32,1,172.8,Snapdragon 778G,2049
+OnePlus 11,Silver,128,8,3000,48,12,1,170.7,Exynos 1380,1716
+Oppo Reno 10,Green,64,12,3000,50,12,1,149.7,Apple A15,2046
+Realme 11,Blue,128,16,4500,48,16,1,169.8,Snapdragon 778G,2324
+Pixel 7,Green,128,6,4500,48,8,1,140.0,Exynos 1380,1051
+Galaxy S23,White,512,6,6000,200,32,1,140.6,Apple A15,2922
+OnePlus 11,White,64,8,3000,12,12,1,161.1,Dimensity 9200,1197
+iPhone 14,Silver,512,8,6000,50,16,0,152.8,Snapdragon 8 Gen 2,1947
+Realme 11,Blue,64,4,4500,50,12,0,153.5,Snapdragon 8 Gen 2,1347
+OnePlus 11,Black,64,16,4500,200,32,1,159.8,Snapdragon 778G,3211
+iPhone 14,White,256,12,3000,108,32,1,146.7,Exynos 1380,2635
+Vivo V27,Silver,64,6,5000,108,50,0,147.4,Snapdragon 8 Gen 2,1158
+Vivo V27,Gold,512,4,4000,12,8,1,157.0,Exynos 1380,1262
+Motorola G73,Silver,128,4,4500,12,50,0,166.4,Exynos 1380,979
+OnePlus 11,White,64,6,4500,64,16,0,161.7,Snapdragon 778G,895
+Vivo V27,White,256,12,5000,200,12,0,150.4,Snapdragon 778G,2442
+iPhone 14,Silver,512,4,5000,108,16,1,155.1,Snapdragon 778G,2254
+Motorola G73,Black,64,4,6000,48,32,1,146.0,Snapdragon 8 Gen 2,1700
+iPhone 14,Green,512,16,6000,50,50,0,142.6,Snapdragon 778G,2549
+Motorola G73,White,256,12,4000,12,50,0,167.4,Snapdragon 8 Gen 2,1907
+OnePlus 11,Silver,256,4,4000,50,50,0,149.3,Snapdragon 778G,1799
+Realme 11,Silver,512,12,3000,50,16,0,146.2,Helio G99,2135
+Oppo Reno 10,Blue,64,6,6000,64,32,0,164.2,Exynos 1380,1192
+Nokia G60,Green,128,8,4500,108,12,1,161.6,Snapdragon 778G,1883
+Realme 11,Gold,256,4,6000,12,12,0,162.2,Apple A15,992
+Redmi Note 12,Black,64,16,4500,50,16,1,148.0,Exynos 1380,2465
+iPhone 14,Gold,64,6,5000,12,50,0,148.1,Exynos 1380,1299
+Redmi Note 12,Green,128,12,6000,48,8,1,147.7,Snapdragon 778G,2260
+Realme 11,Green,256,6,5000,64,16,1,146.1,Dimensity 9200,1388
+Motorola G73,Green,256,4,4000,48,16,1,163.0,Snapdragon 778G,1101
+Nokia G60,Gold,64,12,4000,12,32,1,169.7,Exynos 1380,1226
+Nokia G60,Green,64,8,3000,12,12,1,165.4,Apple A15,1418
+Galaxy S23,Silver,128,6,6000,108,16,1,167.7,Exynos 1380,1905
+Nokia G60,Gold,128,4,5000,50,16,0,154.2,Apple A15,810
+Oppo Reno 10,Green,256,16,4500,50,50,1,162.9,Snapdragon 8 Gen 2,2207
+Nokia G60,Silver,512,12,4000,48,50,0,152.4,Helio G99,2224
+Realme 11,Blue,256,6,4000,64,8,1,158.4,Exynos 1380,1550
+Galaxy S23,Green,64,6,4500,200,32,1,156.9,Snapdragon 778G,2199
+Realme 11,Gold,256,8,5000,50,8,0,146.2,Snapdragon 8 Gen 2,1401
+Realme 11,White,512,8,5000,108,50,1,153.5,Helio G99,2935
+Pixel 7,Green,128,16,6000,48,12,0,173.7,Snapdragon 778G,2105
+Galaxy S23,White,512,16,6000,48,50,0,148.7,Dimensity 9200,2787
+Realme 11,Silver,512,4,3000,200,32,0,144.7,Snapdragon 778G,1975
+Pixel 7,Blue,512,4,4000,108,50,0,154.7,Apple A15,2089
+Pixel 7,Black,128,16,6000,64,32,1,167.7,Apple A15,2388
+Galaxy S23,Blue,512,16,5000,108,32,1,160.4,Dimensity 9200,3473
+Redmi Note 12,Green,512,12,4500,64,32,0,163.8,Snapdragon 8 Gen 2,2570
+Motorola G73,White,512,8,5000,108,32,1,146.6,Helio G99,2540
+Oppo Reno 10,White,64,4,4000,108,32,1,161.7,Snapdragon 778G,1610
+Motorola G73,Gold,512,8,5000,12,12,0,151.3,Apple A15,1795
+Nokia G60,White,128,8,3000,48,8,1,169.2,Snapdragon 8 Gen 2,1791
+Oppo Reno 10,Gold,512,16,4000,108,16,0,162.0,Dimensity 9200,2842
+Nokia G60,Silver,512,12,4500,200,8,0,147.0,Exynos 1380,3072
+Realme 11,Black,128,6,3000,108,32,1,142.3,Apple A15,2038
+iPhone 14,Green,512,12,4000,50,12,1,141.5,Dimensity 9200,2194
+Galaxy S23,Gold,128,12,4500,48,50,1,153.0,Snapdragon 778G,1890
+Oppo Reno 10,Black,512,8,3000,50,12,0,149.3,Helio G99,2199
+Oppo Reno 10,White,128,12,3000,48,32,0,162.6,Apple A15,1407
+Realme 11,White,512,4,4000,50,12,1,157.5,Apple A15,1427
+Redmi Note 12,Black,512,8,6000,108,12,1,149.3,Snapdragon 778G,2597
+Pixel 7,White,64,4,3000,108,32,1,145.2,Exynos 1380,1628
+Realme 11,Silver,64,6,3000,12,12,1,144.5,Snapdragon 8 Gen 2,1183
+Vivo V27,Silver,512,8,4500,200,16,0,170.3,Helio G99,3124
+Pixel 7,Black,512,6,5000,50,16,1,148.5,Apple A15,1578
+Galaxy S23,Gold,256,8,4000,64,12,0,162.8,Helio G99,1701
+Pixel 7,Gold,128,16,4000,12,50,0,168.4,Apple A15,2328
+Redmi Note 12,Black,256,12,6000,50,32,1,161.5,Helio G99,2588
+Pixel 7,Gold,64,16,6000,50,16,1,170.1,Dimensity 9200,2099
+Galaxy S23,Gold,64,6,4000,12,50,1,153.7,Apple A15,960
+Redmi Note 12,Silver,64,12,6000,108,12,0,173.5,Helio G99,2144
+Motorola G73,Gold,64,8,4500,50,50,1,144.7,Snapdragon 8 Gen 2,1344
+Oppo Reno 10,Blue,512,12,4000,108,8,1,143.6,Dimensity 9200,3171
+Oppo Reno 10,Green,64,4,6000,12,16,0,163.1,Dimensity 9200,500
+Nokia G60,White,512,12,4000,108,12,1,173.0,Snapdragon 8 Gen 2,2530
+Motorola G73,Blue,512,4,5000,48,32,0,168.3,Helio G99,1891
+Motorola G73,Gold,64,12,3000,64,12,1,142.7,Snapdragon 778G,1324
+Pixel 7,Silver,64,4,4000,50,32,0,149.8,Snapdragon 8 Gen 2,534
+Oppo Reno 10,Black,128,6,3000,200,12,1,172.6,Helio G99,2320
+Galaxy S23,Gold,256,16,6000,64,50,1,148.9,Snapdragon 8 Gen 2,2769
+OnePlus 11,Silver,64,8,3000,108,50,0,167.3,Snapdragon 8 Gen 2,1450
+OnePlus 11,Green,128,12,4000,50,50,0,168.9,Apple A15,1884
+Redmi Note 12,Gold,128,16,5000,108,8,1,157.3,Helio G99,2493
+Oppo Reno 10,Black,256,8,6000,48,32,0,153.5,Snapdragon 778G,1946
+Oppo Reno 10,Silver,512,8,4000,12,50,0,155.8,Apple A15,2260
+OnePlus 11,Silver,64,4,6000,50,8,0,147.9,Snapdragon 8 Gen 2,887
+Oppo Reno 10,Silver,256,6,4500,48,32,0,171.1,Exynos 1380,1044
+Pixel 7,Green,64,6,3000,48,12,1,155.8,Snapdragon 8 Gen 2,1635
+Vivo V27,Gold,128,16,4500,50,8,1,170.9,Snapdragon 8 Gen 2,2107
+iPhone 14,Green,128,6,4000,108,16,0,143.7,Helio G99,1788
+Motorola G73,White,512,12,5000,200,8,0,174.6,Helio G99,3177
+Nokia G60,White,128,6,6000,48,8,0,155.5,Apple A15,1671
+Redmi Note 12,Gold,128,16,3000,64,32,0,141.7,Snapdragon 778G,2002
+Vivo V27,Green,256,6,6000,48,12,1,141.3,Apple A15,1425
+OnePlus 11,Black,64,12,4000,200,16,1,166.1,Dimensity 9200,2268
+Motorola G73,Silver,64,4,6000,108,50,0,163.1,Snapdragon 8 Gen 2,1225
+Oppo Reno 10,Silver,256,16,3000,108,50,0,168.1,Exynos 1380,2676
+Nokia G60,Gold,512,4,4000,64,8,0,143.7,Snapdragon 8 Gen 2,1507
+Oppo Reno 10,White,64,4,6000,48,32,1,141.2,Snapdragon 8 Gen 2,1571
+Galaxy S23,White,128,4,5000,108,32,0,157.8,Apple A15,986
+Galaxy S23,Silver,64,8,4000,200,50,1,153.6,Exynos 1380,2439
+Nokia G60,Gold,128,8,4000,50,16,0,156.2,Exynos 1380,1032
+Nokia G60,Green,512,4,5000,12,12,1,174.7,Exynos 1380,1954
+OnePlus 11,White,256,16,4500,12,16,0,174.0,Apple A15,2235
+Nokia G60,Green,64,12,3000,12,12,1,173.0,Snapdragon 8 Gen 2,1956
+Pixel 7,White,256,12,4500,48,50,0,167.4,Apple A15,1792
+Oppo Reno 10,White,64,6,6000,64,12,0,152.4,Helio G99,953
+Vivo V27,Blue,128,16,5000,108,32,0,154.4,Helio G99,1898
+Realme 11,White,256,8,4500,50,8,1,159.2,Apple A15,1930
+Nokia G60,Black,64,4,4000,200,8,0,169.1,Exynos 1380,1207
+Redmi Note 12,Gold,128,6,6000,50,50,1,142.4,Snapdragon 8 Gen 2,2059
+Galaxy S23,Gold,256,12,6000,200,32,1,154.9,Apple A15,3215
+Pixel 7,Green,256,8,4500,48,16,0,142.9,Apple A15,1550
+Motorola G73,White,64,8,4500,12,32,0,158.0,Apple A15,1489
+Realme 11,Black,64,4,5000,48,8,0,171.5,Dimensity 9200,1066
+Vivo V27,Green,64,12,3000,64,8,1,167.4,Helio G99,1871
+Realme 11,Blue,128,16,4500,64,32,0,148.0,Exynos 1380,2210
+Nokia G60,Green,64,8,4500,200,32,1,174.2,Snapdragon 778G,2693
+OnePlus 11,Green,256,4,4000,108,8,1,163.4,Exynos 1380,1799
+Galaxy S23,White,256,16,6000,108,16,0,140.4,Snapdragon 778G,2178
+Galaxy S23,Blue,64,12,3000,200,50,0,148.9,Dimensity 9200,2110
+Motorola G73,Green,64,8,4000,64,50,0,149.1,Apple A15,1600
+OnePlus 11,Black,512,16,5000,64,32,0,142.4,Dimensity 9200,2229
+Oppo Reno 10,Black,256,16,5000,64,50,0,173.6,Dimensity 9200,2360
+iPhone 14,Gold,128,16,4500,48,8,0,156.7,Snapdragon 8 Gen 2,1522
+Pixel 7,Blue,512,8,4500,64,8,1,171.4,Helio G99,2557
+Galaxy S23,Blue,64,8,5000,50,32,1,151.3,Snapdragon 778G,1463
+Redmi Note 12,Gold,64,6,4500,12,32,1,144.4,Apple A15,1326
+Galaxy S23,Green,256,12,3000,64,32,0,156.6,Snapdragon 778G,1677
+Realme 11,Blue,64,4,4500,200,16,1,144.0,Exynos 1380,1423
+Galaxy S23,Black,128,16,6000,12,50,1,157.0,Snapdragon 778G,2460
+Galaxy S23,Black,256,6,4500,48,32,1,172.2,Exynos 1380,1700
+iPhone 14,White,64,4,4000,200,12,1,158.2,Helio G99,1845
+iPhone 14,Blue,256,6,3000,12,12,1,161.6,Exynos 1380,1371
+Vivo V27,Green,64,8,4000,200,8,0,145.5,Snapdragon 778G,1928
+Oppo Reno 10,Gold,64,16,4000,48,50,0,141.5,Snapdragon 778G,2232
+Redmi Note 12,Gold,64,4,6000,50,32,1,143.9,Exynos 1380,1422
+Galaxy S23,Green,128,4,3000,48,12,1,160.9,Dimensity 9200,962
+Galaxy S23,Silver,128,4,3000,48,50,1,143.3,Helio G99,1055
+Pixel 7,White,256,4,3000,200,8,0,153.2,Snapdragon 8 Gen 2,1653
+iPhone 14,Gold,64,4,3000,108,16,0,159.3,Apple A15,1522
+Redmi Note 12,Blue,64,6,3000,64,50,1,153.6,Snapdragon 778G,1858
+Motorola G73,White,128,16,6000,64,50,0,145.7,Apple A15,2425
+Vivo V27,Blue,64,8,4500,50,16,0,149.6,Snapdragon 8 Gen 2,1687
+Oppo Reno 10,Black,128,8,4000,50,50,1,172.5,Apple A15,1332
+OnePlus 11,White,64,8,3000,64,8,0,163.7,Snapdragon 8 Gen 2,1174
+Oppo Reno 10,Gold,256,8,4500,108,8,0,157.4,Exynos 1380,2217
+Realme 11,White,64,6,4500,64,16,1,140.4,Dimensity 9200,1192
+Galaxy S23,White,64,12,4000,108,32,0,174.7,Snapdragon 778G,1426
+Vivo V27,White,512,16,6000,50,12,0,163.5,Snapdragon 8 Gen 2,3110
+Realme 11,Silver,128,4,5000,12,32,1,151.1,Apple A15,1099
+Redmi Note 12,White,64,12,5000,200,50,0,170.8,Snapdragon 778G,2683
+OnePlus 11,Blue,64,8,4500,50,12,0,149.0,Dimensity 9200,1226
+iPhone 14,Black,512,12,4000,50,16,1,159.0,Exynos 1380,1990
+Vivo V27,Green,512,16,5000,48,16,1,162.3,Snapdragon 778G,2293
+Vivo V27,White,128,4,4500,48,12,1,147.7,Snapdragon 8 Gen 2,1013
+Galaxy S23,Gold,512,4,6000,48,8,0,174.2,Dimensity 9200,1494
+Nokia G60,White,256,16,5000,200,12,1,166.2,Apple A15,3080
+Vivo V27,Gold,512,16,4500,48,50,0,159.5,Dimensity 9200,2586
+Pixel 7,Blue,256,8,4500,108,8,1,146.3,Dimensity 9200,1844
+OnePlus 11,Gold,128,4,3000,64,16,0,141.9,Helio G99,967
+OnePlus 11,Green,128,12,6000,12,12,1,151.2,Dimensity 9200,1835
+Pixel 7,Black,128,6,3000,50,32,1,166.4,Dimensity 9200,1041
+Motorola G73,Gold,128,6,4000,108,32,1,149.4,Snapdragon 778G,1766
+Pixel 7,Gold,128,16,3000,12,50,1,158.9,Apple A15,2058
+Pixel 7,Black,256,8,3000,108,32,0,165.5,Snapdragon 778G,2182
+OnePlus 11,Green,256,6,5000,108,12,1,143.8,Snapdragon 778G,2048
+Oppo Reno 10,White,128,4,4500,50,12,1,164.0,Snapdragon 8 Gen 2,748
+OnePlus 11,Gold,512,16,6000,64,32,0,143.2,Snapdragon 778G,3083
+Nokia G60,Black,64,12,3000,48,12,1,173.8,Helio G99,1786
+Galaxy S23,Blue,128,16,6000,200,50,0,157.1,Helio G99,2827
+Realme 11,Black,512,12,3000,64,8,1,145.3,Snapdragon 8 Gen 2,2153
+Oppo Reno 10,Blue,64,16,4000,200,50,1,152.0,Exynos 1380,2958
+iPhone 14,Green,128,16,3000,50,50,1,154.5,Apple A15,2540
+Realme 11,White,128,16,5000,50,12,0,166.5,Apple A15,2057
+Galaxy S23,Black,256,12,4500,50,8,1,166.0,Snapdragon 778G,2330
+Nokia G60,Silver,64,12,4000,12,12,1,161.4,Snapdragon 778G,1556
+Nokia G60,Gold,64,16,3000,200,16,1,143.7,Exynos 1380,2942
+iPhone 14,Green,512,6,6000,64,12,0,145.3,Snapdragon 778G,1582
+Oppo Reno 10,Black,256,8,4000,64,12,0,143.3,Apple A15,1211
+Motorola G73,Gold,256,8,4000,108,12,1,160.2,Dimensity 9200,2322
+Pixel 7,Black,256,8,3000,108,8,0,170.7,Helio G99,1692
+Oppo Reno 10,Blue,256,12,4000,108,12,1,155.2,Dimensity 9200,2167
+Motorola G73,Black,64,12,6000,50,8,1,145.6,Dimensity 9200,1869
+Nokia G60,Silver,64,6,4000,64,32,1,159.5,Apple A15,1663
+OnePlus 11,Black,128,8,6000,200,16,1,168.4,Dimensity 9200,2285
+Galaxy S23,Black,128,8,3000,50,8,1,166.0,Exynos 1380,1031
+iPhone 14,Silver,256,16,4500,12,32,1,170.9,Snapdragon 8 Gen 2,2685
+Galaxy S23,Green,256,12,4000,108,8,1,149.7,Snapdragon 778G,2386
+Redmi Note 12,Black,256,8,4500,50,8,0,146.8,Snapdragon 8 Gen 2,1876
+Redmi Note 12,Silver,128,6,6000,50,16,0,170.8,Helio G99,1261
+Oppo Reno 10,Gold,512,6,4000,12,50,0,163.0,Snapdragon 778G,1351
+Nokia G60,Blue,512,8,5000,48,50,0,150.9,Dimensity 9200,2531
+Nokia G60,Blue,128,12,4500,64,8,0,166.0,Helio G99,1382
+Pixel 7,Black,128,6,4000,200,12,0,168.5,Snapdragon 778G,1754
+Pixel 7,Green,128,16,4500,48,32,0,161.5,Exynos 1380,2483
+Pixel 7,Green,128,6,4000,108,12,1,164.1,Exynos 1380,1508
+OnePlus 11,Gold,128,4,3000,50,12,1,153.1,Exynos 1380,1416
+Realme 11,Black,128,4,4500,12,8,1,158.9,Exynos 1380,1104
+Vivo V27,Blue,256,12,5000,12,8,1,158.3,Dimensity 9200,1464
+Realme 11,Green,256,8,5000,64,8,0,169.7,Snapdragon 8 Gen 2,2051
+Galaxy S23,Black,256,12,6000,48,8,0,169.4,Snapdragon 778G,1669
+Realme 11,Green,256,12,4000,64,50,1,169.1,Dimensity 9200,1927
+OnePlus 11,Silver,128,12,4500,50,8,1,140.4,Exynos 1380,2015
+Galaxy S23,Green,512,12,6000,64,50,0,166.2,Snapdragon 8 Gen 2,2719
+Realme 11,Blue,64,16,4500,200,50,1,166.6,Helio G99,3363
+OnePlus 11,White,128,16,4000,12,8,1,163.7,Helio G99,2028
+Vivo V27,Gold,64,6,5000,12,16,1,166.5,Helio G99,1413
+Realme 11,Gold,512,4,3000,108,32,1,169.5,Exynos 1380,1835
+OnePlus 11,Blue,256,12,5000,108,12,0,156.5,Helio G99,2399
+Pixel 7,Green,512,6,6000,50,50,1,157.6,Apple A15,1930
+Nokia G60,Black,128,4,3000,200,32,1,144.4,Snapdragon 778G,2105
+Pixel 7,Green,256,8,6000,48,16,0,153.5,Snapdragon 778G,1578
+Nokia G60,Blue,128,16,4000,64,12,0,162.5,Exynos 1380,1907
+iPhone 14,Gold,256,4,3000,50,12,1,167.3,Apple A15,1201
+iPhone 14,Green,64,8,6000,108,50,0,147.6,Dimensity 9200,1674
+iPhone 14,Gold,64,4,4000,64,8,1,144.8,Dimensity 9200,1100
+Vivo V27,Black,64,16,5000,108,16,1,163.2,Helio G99,2006
+Pixel 7,Gold,512,16,4000,64,50,0,140.1,Snapdragon 8 Gen 2,2838
+Nokia G60,Gold,128,6,4500,48,16,1,146.2,Dimensity 9200,1637
+OnePlus 11,White,512,12,4000,50,8,1,141.0,Snapdragon 8 Gen 2,2768
+Galaxy S23,White,64,4,4000,64,8,1,145.8,Snapdragon 778G,1083
+OnePlus 11,Silver,128,4,4500,200,50,1,146.3,Snapdragon 8 Gen 2,1728
+Galaxy S23,White,64,8,6000,12,8,0,153.6,Snapdragon 778G,910
+Redmi Note 12,Gold,512,16,6000,200,32,0,154.1,Apple A15,3375
+OnePlus 11,Blue,512,4,4000,200,12,1,170.6,Apple A15,2772
+Realme 11,Gold,512,16,4500,12,50,0,157.9,Exynos 1380,2834
+Realme 11,Blue,64,4,4500,200,16,1,165.3,Exynos 1380,2212
+Oppo Reno 10,Blue,128,6,5000,64,32,1,143.6,Helio G99,1726
+Pixel 7,White,128,12,6000,64,50,1,147.9,Dimensity 9200,2274
+Galaxy S23,Green,64,4,3000,64,8,1,164.6,Helio G99,1310
+Galaxy S23,Black,128,16,6000,12,8,1,141.8,Snapdragon 778G,2553
+Pixel 7,White,64,6,6000,200,8,0,157.0,Helio G99,1448
+Vivo V27,White,128,4,5000,12,8,1,161.0,Snapdragon 8 Gen 2,847
+Oppo Reno 10,Green,256,8,3000,64,16,0,161.1,Snapdragon 778G,1922
+Vivo V27,Black,256,12,5000,200,32,0,140.8,Exynos 1380,2379
+Vivo V27,Gold,512,4,3000,200,12,1,151.3,Apple A15,2109
+Vivo V27,Silver,256,6,4000,108,16,1,162.3,Exynos 1380,1906
+Pixel 7,Silver,256,8,3000,108,16,1,145.2,Dimensity 9200,1865
+Vivo V27,Gold,256,6,5000,48,12,1,164.3,Snapdragon 778G,1981
+Realme 11,White,64,6,6000,50,12,1,166.1,Snapdragon 778G,1726
+iPhone 14,Black,256,8,3000,108,8,0,174.4,Snapdragon 8 Gen 2,1839
+Redmi Note 12,White,256,6,3000,12,16,1,147.3,Dimensity 9200,1628
+Galaxy S23,Blue,512,8,4500,108,50,1,168.9,Apple A15,2363
+Galaxy S23,White,256,4,6000,48,12,0,158.2,Snapdragon 778G,1536
+Redmi Note 12,White,256,8,4000,200,12,0,153.1,Snapdragon 778G,2704
+Pixel 7,Gold,128,8,5000,48,32,1,144.3,Snapdragon 8 Gen 2,1821
+OnePlus 11,Gold,512,12,4000,200,50,0,165.7,Helio G99,2895
+Pixel 7,Gold,512,8,6000,200,50,1,148.3,Apple A15,3175
+Galaxy S23,Silver,512,8,3000,50,12,0,153.0,Exynos 1380,1706
+Galaxy S23,Blue,512,4,3000,108,8,0,142.2,Dimensity 9200,2123
+Redmi Note 12,Gold,512,12,6000,12,32,1,168.0,Snapdragon 778G,2265
+Vivo V27,Black,512,16,3000,12,50,0,166.8,Snapdragon 778G,2140
+Pixel 7,Silver,64,4,3000,64,12,0,165.7,Exynos 1380,1198
+Nokia G60,Green,256,4,3000,200,50,0,150.5,Apple A15,1847
